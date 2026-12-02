@@ -1,5 +1,5 @@
 // Bump VERSION whenever app files or data change so phones pick up the update.
-const VERSION = 'data-2026-11-16-0214';
+const VERSION = 'data-2026-12-02-0906';
 const SHELL = `shell-${VERSION}`;
 const TILES = 'tiles-v1';
 const ASSETS = [
